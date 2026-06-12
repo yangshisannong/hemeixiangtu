@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>踏上和美乡途</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body {
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  position: relative;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.container img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.launch-btn {
+  position: absolute;
+  /* 启动按钮位于画面橘红色按钮处 */
+  left: 22%;
+  top: 70%;
+  width: 56%;
+  height: 8%;
+  /* 调试时可取消下面注释看按钮位置 */
+  /* background: rgba(255,0,0,0.2); */
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+  z-index: 10;
+}
+.launch-btn:active {
+  background: rgba(255,255,255,0.15);
+}
+/* 竖屏适配：填满宽度 */
+@media (orientation: portrait) {
+  .container {
+    width: 100%;
+  }
+}
+/* 横屏适配：用高度填充、居中裁剪 */
+@media (orientation: landscape) {
+  body { align-items: flex-start; }
+  .container {
+    width: auto;
+    height: 100vh;
+  }
+  .container img {
+    width: auto;
+    height: 100%;
+  }
+}
+</style>
+</head>
+<body>
+  <div class="container">
+    <img src="bg.jpg" alt="踏上和美乡途">
+    <a href="https://mp.weixin.qq.com/s/WpuBSgAaakZRAM7NOCY7wg" class="launch-btn"></a>
+  </div>
+</body>
+</html>
